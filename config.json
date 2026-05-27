@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperencrypt",
+        "uuid": 8466311,
+        "checksum": "atuoup"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
